@@ -1,0 +1,28 @@
+base:
+  random_state: 42
+
+data:
+  raw_file: "data/raw/customer_purchase_data.csv"
+  interim_dir: "data/interim"
+  processed_dir: "data/processed"
+  test_size: 0.2
+
+model:
+  n_estimators: 100
+  max_depth: 10
+
+schema:
+  target: "PurchaseStatus"
+  numerical_features:
+    - "Age"
+    - "AnnualIncome"
+    - "TimeSpentOnWebsite"
+    - "NumberOfPurchases"
+    - "DiscountsAvailed"
+  features:
+    - "Age"
+    - "AnnualIncome"
+    - "TimeSpentOnWebsite"
+    - "NumberOfPurchases"
+    - "DiscountsAvailed"
+    - "LoyaltyProgram"

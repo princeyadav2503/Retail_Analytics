@@ -1,0 +1,25 @@
+2026-02-07 07:35:43,362 - model_evaluation - INFO - Loading parameters...
+2026-02-07 07:35:43,363 - model_evaluation - INFO - Reading data from data/processed
+2026-02-07 07:35:43,369 - model_evaluation - INFO - Loading model from models\model.pkl
+2026-02-07 07:35:43,513 - model_evaluation - INFO - Accuracy: 0.68
+2026-02-07 07:35:43,513 - model_evaluation - INFO - F1 Score: 0.6444444444444445
+2026-02-07 07:35:44,145 - model_evaluation - INFO - Metrics saved to reports\metrics.json
+2026-02-07 07:42:14,980 - model_evaluation - INFO - Loading parameters...
+2026-02-07 07:42:14,981 - model_evaluation - INFO - Reading data from data/processed
+2026-02-07 07:42:14,995 - model_evaluation - INFO - Loading model from models\model.pkl
+2026-02-07 07:42:15,109 - model_evaluation - INFO - Accuracy: 0.68
+2026-02-07 07:42:15,109 - model_evaluation - INFO - F1 Score: 0.6444444444444445
+2026-02-07 07:42:15,670 - model_evaluation - INFO - Metrics saved to reports\metrics.json
+2026-02-07 07:50:12,772 - model_evaluation - INFO - Loading parameters...
+2026-02-07 07:50:12,773 - model_evaluation - INFO - Reading data from data/processed
+2026-02-07 07:50:12,776 - model_evaluation - INFO - Loading model from models\model.pkl
+2026-02-07 07:50:12,867 - model_evaluation - INFO - Accuracy: 0.9533333333333334
+2026-02-07 07:50:12,867 - model_evaluation - INFO - F1 Score: 0.9426229508196722
+2026-02-07 07:50:13,438 - model_evaluation - INFO - Metrics saved to reports\metrics.json
+2026-02-07 08:11:12,048 - model_evaluation - INFO - Loading parameters...
+2026-02-07 08:11:12,051 - model_evaluation - INFO - Reading data from data/processed
+2026-02-07 08:11:12,055 - model_evaluation - INFO - Loading model from models\model.pkl
+2026-02-07 08:11:12,159 - model_evaluation - INFO - Accuracy: 0.9533333333333334
+2026-02-07 08:11:12,159 - model_evaluation - INFO - F1 Score: 0.9426229508196722
+2026-02-07 08:11:13,067 - model_evaluation - INFO - Metrics saved to reports\metrics.json
+2026-02-07 08:11:13,067 - model_evaluation - INFO - MLflow Run ID: 4d6622ba707643f385871b5feefb0bde
